@@ -17,7 +17,7 @@
 ## <a href="01_Assessment_Week - TheeHuisje/index.html" target="_blank">TheeHuisje</a>
 ## <a href="Week_03 - Optioneel_Opdrachten - Sass+Bootstrap/KimSing_SASS/extra-opdracht_kim-sing-portfolio-home.html" target="_blank">KimSing</a>
 ## <a href="Week_03 - Optioneel_Opdrachten - Sass+Bootstrap/Cooking_SASS/extra-opdracht-cooking.html" target="_blank">Cooking</a>
-##  <a href="Week_03 - Optioneel_Opdrachten - Sass+Bootstrap/SuperShop_Bootstrap/home.html" target="_blank">SuperShop</a>
+###  <a href="Week_03 - Optioneel_Opdrachten - Sass+Bootstrap/SuperShop_Bootstrap/home.html" target="_blank">SuperShop</a>
 
 
 
