@@ -1,5 +1,5 @@
-## HOME
-##### - <a href="https://marvel-eb.github.io/TG-Web-Dev" target="_blank">Home</a>
+
+## - <a href="https://marvel-eb.github.io/TG-Web-Dev" target="_blank">HOME</a>
  
 ## JAVASCRIPT
 ##### - <a href="https://marvel-eb.github.io/TG-Web-Dev/Week_05%20-%2009%20[%20JavaScript%20]/Stopwatch%20-%20CSS_HTML_JS/stopwatch.html" target="_blank">Stopwatch </a>
