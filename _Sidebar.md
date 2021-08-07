@@ -6,8 +6,8 @@
 ## SASS
 ## BOOTSTRAP
 ## <a href="https://marvel-eb.github.io/WeatherApp_Preview/" target="_blank">Weather App</a> 
-## <a href="https://marvel-eb.github.io/ReactMix_Preview/" target="_blank">React Mix
-        </a>
+## <a href="https://marvel-eb.github.io/ReactMix_Preview/" target="_blank">React Mix </a>
+       
 ## <a href="Week_02 - CSS/06_Transitions/opdracht_02.html" target="_blank">Transitions</a>
 ## <a href="Week_02 - CSS/04_Pseudo Elements/opdracht_04.html" target="_blank">Pseudo Elements</a>
 ## <a href="Week_05 - 09 [ JavaScript ]/Stopwatch - CSS_HTML_JS/stopwatch.html" target="_blank">Stopwatch</a>
