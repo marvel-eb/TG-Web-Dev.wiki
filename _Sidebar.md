@@ -4,8 +4,8 @@
 ## JAVASCRIPT
 ##### - <a href="https://marvel-eb.github.io/TG-Web-Dev/Week_05%20-%2009%20[%20JavaScript%20]/Stopwatch%20-%20CSS_HTML_JS/stopwatch.html" target="_blank">Stopwatch </a>
 ##### - <a href="https://marvel-eb.github.io/TG-Web-Dev/Week_05%20-%2009%20[%20JavaScript%20]/QuizApp%20-%20CSS_HTML_JS/quiz.html" target="_blank">Quiz App</a>
+##### - <a href="https://marvel-eb.github.io/TG-Web-Dev/Week_05%20-%2009%20[%20JavaScript%20]/Carousel%20-%20CSS_HTML_JS/carousel.html" target="_blank"> Carousel</a>
 
-##### - <a href="Whttps://marvel-eb.github.io/TG-Web-Dev/Week_05%20-%2009%20[%20JavaScript%20]/Carousel%20-%20CSS_HTML_JS/carousel.html" target="_blank">Carousel</a>
 
 ## CSS    
 
