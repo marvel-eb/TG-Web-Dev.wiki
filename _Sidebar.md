@@ -1,12 +1,13 @@
 ## HOME
-##### - <a href="https://marvel-eb.github.io/TG-Web-Dev" target="_blank">Stopwatch</a>
+##### - <a href="https://marvel-eb.github.io/TG-Web-Dev" target="_blank">Home</a>
  
 ## JAVASCRIPT
-##### - <a href="Week_05 - 09 [ JavaScript ]/Stopwatch - CSS_HTML_JS/stopwatch.html" target="_blank">Stopwatch</a>
-##### - <a href="Week_05 - 09 [ JavaScript ]/Stopwatch - CSS_HTML_JS/stopwatch.html" target="_blank">Quiz App </a>
+##### - <a href="https://marvel-eb.github.io/TG-Web-Dev/Week_05%20-%2009%20[%20JavaScript%20]/QuizApp%20-%20CSS_HTML_JS/quiz.html" target="_blank">Quiz App</a>
+##### - <a href="https://marvel-eb.github.io/TG-Web-Dev/Week_05%20-%2009%20[%20JavaScript%20]/Stopwatch%20-%20CSS_HTML_JS/stopwatch.html" target="_blank">Quiz App </a>
+##### - <a href="Whttps://marvel-eb.github.io/TG-Web-Dev/Week_05%20-%2009%20[%20JavaScript%20]/Carousel%20-%20CSS_HTML_JS/carousel.html" target="_blank">Carousel</a>
 
 ## CSS    
-##### - <a href="Week_05 - 09 [ JavaScript ]/Stopwatch - CSS_HTML_JS/stopwatch.html" target="_blank">Carousel</a>
+
 ##### - <a href="Week_02 - CSS/06_Transitions/opdracht_02.html" target="_blank">Transitions</a>
 ##### - <a href="Week_02 - CSS/04_Pseudo Elements/opdracht_04.html" target="_blank">Pseudo Elements</a>
 
